@@ -1,0 +1,56 @@
+note_id,appointment_id,root_cause,confidence,summary,recommended_action,validation_status,raw_response
+N001,A0872,forgot_or_no_reminder,1.0,Patient forgot the appointment because she did not receive a reminder message.,Reschedule the appointment for next week and update contact preferences for reminders.,valid,"{
+  ""root_cause"": ""forgot_or_no_reminder"",
+  ""confidence"": 1.0,
+  ""summary"": ""Patient forgot the appointment because she did not receive a reminder message."",
+  ""recommended_action"": ""Reschedule the appointment for next week and update contact preferences for reminders.""
+}"
+N002,A0897,distance_or_transport,0.99,Patient missed the appointment because they live far away and could not find transportation.,Reschedule with telehealth option if available or assist with transport coordination.,valid,"{
+  ""root_cause"": ""distance_or_transport"",
+  ""confidence"": 0.99,
+  ""summary"": ""Patient missed the appointment because they live far away and could not find transportation."",
+  ""recommended_action"": ""Reschedule with telehealth option if available or assist with transport coordination.""
+}"
+N003,A0526,cost_or_fee,1.0,Patient skipped the appointment because the consultation fee was too high and asked about discounts.,Provide information on available financial assistance or discount options for follow-ups.,valid,"{
+  ""root_cause"": ""cost_or_fee"",
+  ""confidence"": 1.0,
+  ""summary"": ""Patient skipped the appointment because the consultation fee was too high and asked about discounts."",
+  ""recommended_action"": ""Provide information on available financial assistance or discount options for follow-ups.""
+}"
+N004,A0926,other,0.0,No note recorded,Re-call patient,skipped_blank,
+N005,A0534,illness_or_emergency,1.0,Patient missed the clinic appointment due to a high fever and body aches.,Reschedule the appointment after the patient has recovered.,valid,"{
+  ""root_cause"": ""illness_or_emergency"",
+  ""confidence"": 1.0,
+  ""summary"": ""Patient missed the clinic appointment due to a high fever and body aches."",
+  ""recommended_action"": ""Reschedule the appointment after the patient has recovered.""
+}"
+N006,A0507,work_or_schedule,1.0,The patient missed the appointment due to an urgent work meeting.,Reschedule the appointment for an evening slot as requested.,valid,"{
+  ""root_cause"": ""work_or_schedule"",
+  ""confidence"": 1.0,
+  ""summary"": ""The patient missed the appointment due to an urgent work meeting."",
+  ""recommended_action"": ""Reschedule the appointment for an evening slot as requested.""
+}"
+N007,A0333,forgot_or_no_reminder,0.95,Patient forgot the appointment because they did not receive an SMS reminder and wants to rebook.,Help the patient reschedule the appointment and check SMS notification settings.,valid,"{
+  ""root_cause"": ""forgot_or_no_reminder"",
+  ""confidence"": 0.95,
+  ""summary"": ""Patient forgot the appointment because they did not receive an SMS reminder and wants to rebook."",
+  ""recommended_action"": ""Help the patient reschedule the appointment and check SMS notification settings.""
+}"
+N008,A0222,distance_or_transport,0.95,Patient missed the clinic appointment due to a city bus strike and lack of available transport.,Reschedule the appointment and offer telehealth or transport assistance options if available.,valid,"{
+  ""root_cause"": ""distance_or_transport"",
+  ""confidence"": 0.95,
+  ""summary"": ""Patient missed the clinic appointment due to a city bus strike and lack of available transport."",
+  ""recommended_action"": ""Reschedule the appointment and offer telehealth or transport assistance options if available.""
+}"
+N009,A0977,other,0.8,Patient unreachable as phone was switched off after three attempts.,Try calling again at a different time or send a letter to reschedule.,valid,"{
+  ""root_cause"": ""other"",
+  ""confidence"": 0.8,
+  ""summary"": ""Patient unreachable as phone was switched off after three attempts."",
+  ""recommended_action"": ""Try calling again at a different time or send a letter to reschedule.""
+}"
+N010,A0596,work_or_schedule,1.0,Patient missed the appointment due to a factory shift change and inability to take leave.,Reschedule the appointment for a Saturday as requested by the patient.,valid,"{
+  ""root_cause"": ""work_or_schedule"",
+  ""confidence"": 1.0,
+  ""summary"": ""Patient missed the appointment due to a factory shift change and inability to take leave."",
+  ""recommended_action"": ""Reschedule the appointment for a Saturday as requested by the patient.""
+}"
