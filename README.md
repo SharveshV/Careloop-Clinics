@@ -2,24 +2,23 @@
 Repository link : https://github.com/SharveshV/Careloop-Clinics
 
 An end-to-end capstone project analyzing missed appointments across eight outpatient clinics in six Indian cities. The workflow cleans booking data, investigates no-show patterns with MySQL, builds an appointment risk model, and uses Gemini to structure call-centre notes into follow-up reasons.
+  
+## Key findings:
+--218 of 990 appointments were missed (22.0%).
+--No-show rate was 30.8% without a reminder and 15.3% with one.
+--Bookings 31+ days ahead: 60.5% (26 of 43). Bookings 1-7 days ahead: 16.2%.
+--Gomti Nagar had the highest clinic rate: 33.3% of 90 appointments.
 
-## Four-part summary
+## Model:
 
-- **Part 1 — Data preparation:** Cleaned 1,020 raw appointment records into 990 analysis-ready appointments.
-- **Part 2 — SQL analysis:** Found 218 no-shows among 990 appointments, an overall no-show rate of 22.02% across eight clinics.
-- **Part 3 — Risk modeling:** Logistic regression achieved the highest reference cross-validated ROC-AUC at approximately 0.77; the selected decision threshold was 0.35.
-- **Part 4 — Follow-up notes:** Analyzed the first 10 notes; 9 contained text, and at least 7 of those 9 classifications agreed with the expected root causes.
+CareLoop clinics: the Logistic regression was chosen: it ties with the tuned forest and is simpler.
+                  At a 0.35 threshold on the random test split: ROC-AUC 0.79, precision 0.57,
+                  recall 0.57, with 49 of 198 appointments flagged. On a time-based split
+                  (latest 20% held out): ROC-AUC 0.83, precision 0.56, recall 0.52.
 
-## Recommendation
-
-CareLoop should use the logistic regression model to rank appointments for evening-before outreach, after reminders have been sent or skipped. It was selected for the highest reference five-fold cross-validated ROC-AUC (about 0.77); a 0.35 threshold improved the out-of-fold F1 score to about 0.49 (precision 0.51, recall 0.47), and should be adjusted to match available call capacity. The SQL analysis found a 22.02% overall no-show rate (218 of 990 appointments), with no-shows at 60.5% for bookings made 31 or more days ahead (26 of 43) versus 16.2% for bookings made 1–7 days ahead (63 of 390). Among clinics with at least 95 appointments, Hadapsar Care Centre had the highest rate at 27.3%. Use the note analysis to shape follow-up questions and actions, while treating its 10-note sample as illustrative rather than a clinic-wide estimate.
-
-## Project workflow
-
-1. **Prepare the data:** Validate, clean, and enrich the appointment and clinic records; document rejected rows and generate features such as lead days.
-2. **Analyze in MySQL:** Create the `clinics` and `appointments` tables, load the cleaned records, and run queries for clinic, lead-time, monthly, and city patterns.
-3. **Model no-show risk:** Compare logistic regression, decision tree, and random forest models; tune and select a model and threshold using training data.
-4. **Structure follow-up notes:** Use Gemini to classify notes into allowed root-cause categories, validate the responses, and join them with appointment data.
+Call-note classification
+The first 10 notes were processed (one was blank). Gemini matched the
+hand-assigned label on [X] of 9. This is a demonstration, not an evaluation.
 
 ## Repository contents
 
