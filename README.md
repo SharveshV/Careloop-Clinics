@@ -4,10 +4,10 @@ Repository link : https://github.com/SharveshV/Careloop-Clinics
 An end-to-end capstone project analyzing missed appointments across eight outpatient clinics in six Indian cities. The workflow cleans booking data, investigates no-show patterns with MySQL, builds an appointment risk model, and uses Gemini to structure call-centre notes into follow-up reasons.
   
 ## Key findings:
---218 of 990 appointments were missed (22.0%).
---No-show rate was 30.8% without a reminder and 15.3% with one.
---Bookings 31+ days ahead: 60.5% (26 of 43). Bookings 1-7 days ahead: 16.2%.
---Gomti Nagar had the highest clinic rate: 33.3% of 90 appointments.
+218 of 990 appointments were missed (22.0%).
+No-show rate was 30.8% without a reminder and 15.3% with one.
+Bookings 31+ days ahead: 60.5% (26 of 43). Bookings 1-7 days ahead: 16.2%.
+Gomti Nagar had the highest clinic rate: 33.3% of 90 appointments.
 
 ## Model:
 
